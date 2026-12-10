@@ -1,16 +1,13 @@
-## Hi there 👋
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="banner_github_dark.png">
+  <img alt="Ismaïl Alibouch - Computer Science Engineering" src="banner_github_light.png" width="100%">
+</picture>
 
-<!--
-**ismailalibouch/ismailalibouch** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Hi, I'm Ismaïl 👋
 
-Here are some ideas to get you started:
+Engineering student at **IMT Nord Europe**, after three years of CPGE MP (mathematics & physics) at Lycée Condorcet in Paris.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🔭 Currently learning **Python** and **Java**
+- 🎮 Building a 2D platformer in Python & Pygame, designed to be played by a reinforcement learning agent
+- 🎨 Former freelance 3D artist (Blender, Photoshop)
+- 💼 Looking for a 2-4 month internship starting May 2027
