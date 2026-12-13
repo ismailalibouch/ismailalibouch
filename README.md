@@ -12,7 +12,7 @@ Computer Science Engineering student at **IMT Nord Europe**, after three years o
 
 - 🎮 Building a 2D platformer in Python & Pygame, designed to be played by a reinforcement learning agent
 - 🎨 Former freelance 3D artist: thumbnails and visuals for YouTube creators
-- 💼 Looking for a 2–4 month internship starting May 2027
+- 💼 Looking for a 3–4 month internship starting May 2027
 
 ## Tech Stack
 
