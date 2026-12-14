@@ -10,9 +10,9 @@
 
 Computer Science Engineering student at **IMT Nord Europe**, after three years of CPGE MP (mathematics, physics & computer science) at Lycée Condorcet in Paris.
 
-- 🎮 Building a 2D platformer in Python & Pygame, designed to be played by a reinforcement learning agent
-- 🎨 Former freelance 3D artist: thumbnails and visuals for YouTube creators
-- 💼 Looking for a 3–4 month internship starting May 2027
+-  Building a 2D platformer in Python & Pygame, designed to be played by a reinforcement learning agent
+-  Former freelance 3D artist: thumbnails and visuals for YouTube creators
+-  Looking for a 3–4 month internship starting May 2027
 
 ## Tech Stack
 
